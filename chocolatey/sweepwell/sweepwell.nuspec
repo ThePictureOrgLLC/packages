@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>sweepwell</id>
+    <version>1.1.9</version>
+    <title>Sweepwell Empty Folder Cleaner</title>
+    <authors>The Picture Org LLC</authors>
+    <owners>The Picture Org LLC</owners>
+    <projectUrl>https://thepictureorg.com/sweepwell</projectUrl>
+    <packageSourceUrl>https://github.com/ThePictureOrgLLC/packages</packageSourceUrl>
+    <docsUrl>https://thepictureorg.com/sweepwell-guide</docsUrl>
+    <licenseUrl>https://thepictureorg.com/sweepwell</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <copyright>(c) 2026 The Picture Org LLC</copyright>
+    <tags>empty-folders cleanup lightroom photo thepictureorg freeware</tags>
+    <summary>Finds and removes empty folders on photo drives, with a preview and a log.</summary>
+    <description>Finds and removes empty folders on photo drives, with a preview and a log. Windows and Mac app plus a Lightroom Classic plug-in.</description>
+    <releaseNotes>https://thepictureorg.com/sweepwell</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

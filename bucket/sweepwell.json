@@ -1,0 +1,43 @@
+{
+    "version": "1.1.9",
+    "description": "Finds and removes empty folders on photo drives, with a preview and a log. Windows and Mac app plus a Lightroom Classic plug-in.",
+    "homepage": "https://thepictureorg.com/sweepwell",
+    "license": {
+        "identifier": "Freeware",
+        "url": "https://thepictureorg.com/sweepwell"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/sweepwright/ThePictureOrg-Sweepwell-Setup-1.1.9.exe#/setup.exe",
+            "hash": "27ef60a83d092b1b5cdc0214c910ed421ddbcfcc9ed1b3c187773398318392d1"
+        }
+    },
+    "installer": {
+        "script": [
+            "$p = Start-Process \"$dir\\setup.exe\" -ArgumentList \"/S\" -Wait -PassThru",
+            "if ($p.ExitCode -ne 0) { throw \"Setup failed with exit code $($p.ExitCode)\" }",
+            "Remove-Item \"$dir\\setup.exe\""
+        ]
+    },
+    "uninstaller": {
+        "script": [
+            "$k = Get-ItemProperty \"HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\PictureOrgSweepwright\" -ErrorAction SilentlyContinue",
+            "if ($k -and $k.QuietUninstallString) { Start-Process cmd.exe -ArgumentList \"/c\", $k.QuietUninstallString -Wait }"
+        ]
+    },
+    "checkver": {
+        "url": "https://pictureorg-keys.thepictureorg.workers.dev/latest.json",
+        "jsonpath": "$.sweepwright.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/sweepwright/ThePictureOrg-Sweepwell-Setup-$version.exe#/setup.exe",
+                "hash": {
+                    "url": "https://pictureorg-keys.thepictureorg.workers.dev/latest.json",
+                    "jsonpath": "$.sweepwright.installer.windows.sha256"
+                }
+            }
+        }
+    }
+}
