@@ -1,0 +1,44 @@
+{
+    "version": "1.6.34",
+    "description": "Sets each photo's Date Taken from the date in its file name, a camera date stamp or a date printed on the border. Preview first, undo any run.",
+    "homepage": "https://thepictureorg.com/datewell",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://github.com/ThePictureOrgLLC/packages/blob/main/licenses/datewell.txt"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/datewell/ThePictureOrg-Datewell-Setup-1.6.34.exe#/setup.exe",
+            "hash": "535830e8be930fe291d288e78594dce3731ddfc1ec6b05b79f8f74422347cf6c"
+        }
+    },
+    "installer": {
+        "script": [
+            "$p = Start-Process \"$dir\\setup.exe\" -ArgumentList \"/S\" -Wait -PassThru",
+            "if ($p.ExitCode -ne 0) { throw \"Setup failed with exit code $($p.ExitCode)\" }",
+            "Remove-Item \"$dir\\setup.exe\""
+        ]
+    },
+    "uninstaller": {
+        "script": [
+            "$k = Get-ItemProperty \"HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\PictureOrgDatewell\" -ErrorAction SilentlyContinue",
+            "if ($k -and $k.QuietUninstallString) { Start-Process cmd.exe -ArgumentList \"/c\", $k.QuietUninstallString -Wait }"
+        ]
+    },
+    "checkver": {
+        "url": "https://pictureorg-keys.thepictureorg.workers.dev/latest.json",
+        "jsonpath": "$.datewell.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/datewell/ThePictureOrg-Datewell-Setup-$version.exe#/setup.exe",
+                "hash": {
+                    "url": "https://pictureorg-keys.thepictureorg.workers.dev/latest.json",
+                    "jsonpath": "$.datewell.installer.windows.sha256"
+                }
+            }
+        }
+    },
+    "notes": "Datewell runs as a free 21-day trial. Buy a license key at https://thepictureorg.com/tools#buy"
+}
