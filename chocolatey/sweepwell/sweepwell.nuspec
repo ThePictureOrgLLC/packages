@@ -9,7 +9,8 @@
     <projectUrl>https://thepictureorg.com/sweepwell</projectUrl>
     <packageSourceUrl>https://github.com/ThePictureOrgLLC/packages</packageSourceUrl>
     <docsUrl>https://thepictureorg.com/sweepwell-guide</docsUrl>
-    <licenseUrl>https://thepictureorg.com/sweepwell</licenseUrl>
+    <licenseUrl>https://github.com/ThePictureOrgLLC/packages/blob/main/licenses/sweepwell.txt</licenseUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/ThePictureOrgLLC/packages@main/icons/sweepwell.png</iconUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
     <copyright>(c) 2026 The Picture Org LLC</copyright>
     <tags>empty-folders cleanup lightroom photo thepictureorg freeware</tags>

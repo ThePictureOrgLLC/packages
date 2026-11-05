@@ -1,0 +1,88 @@
+Picture Org Video Finishing Toolbox
+License (21-day free trial, then a paid license key; modification not permitted)
+Version 2.0, October 2026
+
+Copyright (c) 2026 The Picture Org LLC (trade name "The Picture Org(anizer)"). All rights not expressly granted
+below are reserved.
+
+1. Definitions
+   "Software" means the scripts, dashboards, launchers, documentation and other files in this folder that are owned
+   by The Picture Org LLC. It does not include the third-party components listed in NOTICE.txt.
+   "You" means the person or organization that installs or uses the Software.
+   "License key" means the key The Picture Org LLC sends you when you buy a license. It names the licensed person.
+   "Major version" means the first number of the version (for example, 1 in version 1.11.0).
+
+2. Free trial
+   a. You may install and use the Software free of charge for 21 days from the day you first use it on a computer,
+      with every feature, to decide whether it suits your work.
+   b. After the 21 days, the Software keeps working for 7 more days and reminds you to buy a license. After that it
+      no longer processes files until a license key is entered. The dashboards, your settings, and every file the
+      Software has already produced stay available to you.
+
+3. What a license allows
+   Once you have bought a license and entered its license key:
+   a. The person named on the key may install and use the Software on up to 2 computers that they use, for any
+      lawful purpose, including in a commercial business that digitizes, restores or preserves media for its
+      customers. A license is for one person; each other person who uses the Software needs their own license.
+   b. You may make backup copies of the Software.
+   c. You may change the settings and branding the Software is designed to let you change: branding.json (studio
+      name, logo, colors), the logo and font files in the assets folder, the settings files the dashboards save,
+      and the options of each tool. These are configuration, not modification.
+   d. Updates within the same major version are complimentary: the license key works with every version that has
+      the same major version as the key (for example, every 1.x version). A later major version may need an
+      upgrade key.
+   e. To move the Software to another computer, use "Remove license from this computer" in the dashboard on the
+      old computer, then enter the key on the new one.
+
+4. Files you make
+   Every video, report and other file the Software produces for you is yours to keep and use without restriction,
+   during the trial and after it.
+
+5. What you may not do
+   a. Modify, translate, adapt or create derivative works of the Software, including editing the scripts, except as
+      allowed in 3(c).
+   b. Sell, rent, lease, sublicense or charge for the Software itself, or include it in a product you sell.
+   c. Share, publish or sell your license key, or use one license key for more than one person or on more than 3
+      computers at a time.
+   d. Get around, disable or tamper with the trial or the license key check, for example by changing the trial
+      files or the computer's clock.
+   e. Distribute, publish or share copies of the Software with others, except unmodified copies within your own
+      organization (each user still needs their own license after the trial), without written permission from
+      The Picture Org LLC.
+   f. Remove or change the copyright notices, this license or NOTICE.txt.
+
+6. Purchases
+   Licenses are sold through The Picture Org's online store, and the store's terms of sale and refund policy apply
+   to your purchase. If an order is refunded or charged back, its license key ends and later versions of the
+   Software may refuse it.
+
+7. Third-party components
+   FFmpeg, PowerShell and the Playfair Display font are included under their own licenses, listed in NOTICE.txt.
+   This license does not limit any right those licenses give you in those components, and nothing in the trial
+   or the license key check restricts your use of them.
+
+8. Updates and support
+   The Picture Org LLC may release new versions but has no obligation to provide updates, support or fixes.
+   Update-Toolbox.ps1 updates only the third-party components.
+
+9. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+   THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. Always keep your
+   original media and files until you have checked the results.
+
+10. Limitation of liability
+   TO THE FULLEST EXTENT PERMITTED BY LAW, THE PICTURE ORG LLC WILL NOT BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, INCLUDING LOSS OR CORRUPTION OF DATA, MEDIA OR FILES, LOST PROFITS, OR INDIRECT, INCIDENTAL OR
+   CONSEQUENTIAL DAMAGES, ARISING FROM OR IN CONNECTION WITH THE SOFTWARE OR ITS USE, EVEN IF ADVISED OF THE
+   POSSIBILITY OF SUCH DAMAGES. IN ANY CASE, ITS TOTAL LIABILITY IS LIMITED TO THE AMOUNT YOU PAID FOR YOUR LICENSE.
+
+11. Ending this license
+   This license ends automatically if you break any of its terms. When it ends you must stop using the Software and
+   delete your copies. Files the Software already produced for you remain yours.
+
+12. Governing law
+   This license is governed by the laws of the State of Oregon, USA, without regard to its conflict-of-law rules.
+
+13. Permissions and questions
+    For permission to do anything this license does not allow, contact The Picture Org LLC through
+    https://thepictureorg.com.

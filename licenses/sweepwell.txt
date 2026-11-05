@@ -1,0 +1,57 @@
+Sweepwell™ Empty Folder Cleaner
+Donationware License (free to use; modification not permitted)
+Version 1.0, October 2026
+
+Copyright (c) 2026 The Picture Org LLC (trade name "The Picture Org(anizer)"). All rights not expressly granted
+below are reserved. Sweepwell is a trademark of The Picture Org LLC.
+
+1. Definitions
+   "Software" means the script, launchers, documentation and other files in this folder.
+   "You" means the person or organization that installs or uses the Software.
+
+2. What you may do
+   a. Install and use the Software, free of charge, for any lawful purpose, including in a commercial business that
+      digitizes, restores or preserves media for its customers.
+   b. Install it on as many of your own computers as you need, and make backup copies.
+   c. Use the options the Software is designed to offer. This is configuration, not modification.
+   d. Keep and use, without restriction, every log and other file the Software produces for you.
+
+3. What you may not do
+   a. Modify, translate, adapt or create derivative works of the Software, including editing the scripts, except as
+      allowed in 2(c).
+   b. Sell, rent, lease, sublicense or charge for the Software itself, or include it in a product you sell.
+   c. Distribute, publish or share copies of the Software with others, except unmodified copies within your own
+      organization, without written permission from The Picture Org LLC.
+   d. Remove or change the copyright notices or this license.
+
+4. Donations (optional)
+   The Software is donationware. It is free, and using it does not require any payment. If it helps your work and
+   you would like to say thanks, you are welcome to send the author some lunch money:
+   https://paypal.me/SpearJohn
+   A donation is a voluntary gift. It does not buy the Software, a support agreement, updates, or any rights beyond
+   this license, and it is not refundable.
+
+5. Updates
+   The Picture Org LLC may release new versions but has no obligation to provide updates, support or fixes.
+
+6. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+   THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. Check the preview
+   before removing folders.
+
+7. Limitation of liability
+   TO THE FULLEST EXTENT PERMITTED BY LAW, THE PICTURE ORG LLC WILL NOT BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, INCLUDING LOSS OR CORRUPTION OF DATA, MEDIA OR FILES, LOST PROFITS, OR INDIRECT, INCIDENTAL OR
+   CONSEQUENTIAL DAMAGES, ARISING FROM OR IN CONNECTION WITH THE SOFTWARE OR ITS USE, EVEN IF ADVISED OF THE
+   POSSIBILITY OF SUCH DAMAGES.
+
+8. Ending this license
+   This license ends automatically if you break any of its terms. When it ends you must stop using the Software and
+   delete your copies. Files the Software already produced for you remain yours.
+
+9. Governing law
+   This license is governed by the laws of the State of Oregon, USA, without regard to its conflict-of-law rules.
+
+10. Permissions and questions
+    For permission to do anything this license does not allow, contact The Picture Org LLC through
+    https://thepictureorg.com.

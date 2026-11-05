@@ -4,7 +4,7 @@
     "homepage": "https://thepictureorg.com/sweepwell",
     "license": {
         "identifier": "Freeware",
-        "url": "https://thepictureorg.com/sweepwell"
+        "url": "https://github.com/ThePictureOrgLLC/packages/blob/main/licenses/sweepwell.txt"
     },
     "architecture": {
         "64bit": {
