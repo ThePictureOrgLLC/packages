@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>spoolwell</id>
+    <version>1.16.8</version>
+    <title>Spoolwell Video Finishing Toolbox</title>
+    <authors>The Picture Org LLC</authors>
+    <owners>The Picture Org LLC</owners>
+    <projectUrl>https://thepictureorg.com/spoolwell</projectUrl>
+    <packageSourceUrl>https://github.com/ThePictureOrgLLC/packages</packageSourceUrl>
+    <docsUrl>https://thepictureorg.com/spoolwell-guide</docsUrl>
+    <licenseUrl>https://github.com/ThePictureOrgLLC/packages/blob/main/licenses/spoolwell.txt</licenseUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/ThePictureOrgLLC/packages@main/icons/spoolwell.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <copyright>(c) 2026 The Picture Org LLC</copyright>
+    <tags>video vhs digitizing lightroom thepictureorg trial</tags>
+    <summary>Checks, merges, trims, splits, titles and re-dates captured VHS, Hi8 and MiniDV video while keeping picture and sound in sync.</summary>
+    <description>Checks, merges, trims, splits, titles and re-dates captured VHS, Hi8 and MiniDV video while keeping picture and sound in sync.
+
+Spoolwell runs as a free 21-day trial, then needs a license key from https://thepictureorg.com/tools#buy.</description>
+    <releaseNotes>https://thepictureorg.com/spoolwell</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

@@ -1,0 +1,44 @@
+{
+    "version": "1.0.22",
+    "description": "Finds sideways and upside-down photos and turns copies, never your originals. Lightroom Classic plug-in and Windows and Mac app.",
+    "homepage": "https://thepictureorg.com/pivotwell",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://github.com/ThePictureOrgLLC/packages/blob/main/licenses/pivotwell.txt"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/rotationcheck/ThePictureOrg-Pivotwell-Setup-1.0.22.exe#/setup.exe",
+            "hash": "d27afb8a6a4e864851a248cb66d06cd8987b950881ee72a207da2d7ba547a2ab"
+        }
+    },
+    "installer": {
+        "script": [
+            "$p = Start-Process \"$dir\\setup.exe\" -ArgumentList \"/S\" -Wait -PassThru",
+            "if ($p.ExitCode -ne 0) { throw \"Setup failed with exit code $($p.ExitCode)\" }",
+            "Remove-Item \"$dir\\setup.exe\""
+        ]
+    },
+    "uninstaller": {
+        "script": [
+            "$k = Get-ItemProperty \"HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\PictureOrgRotationCheck\" -ErrorAction SilentlyContinue",
+            "if ($k -and $k.QuietUninstallString) { Start-Process cmd.exe -ArgumentList \"/c\", $k.QuietUninstallString -Wait }"
+        ]
+    },
+    "checkver": {
+        "url": "https://pictureorg-keys.thepictureorg.workers.dev/latest.json",
+        "jsonpath": "$.rotationcheck.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/rotationcheck/ThePictureOrg-Pivotwell-Setup-$version.exe#/setup.exe",
+                "hash": {
+                    "url": "https://pictureorg-keys.thepictureorg.workers.dev/latest.json",
+                    "jsonpath": "$.rotationcheck.installer.windows.sha256"
+                }
+            }
+        }
+    },
+    "notes": "Pivotwell runs as a free 21-day trial. Buy a license key at https://thepictureorg.com/tools#buy"
+}

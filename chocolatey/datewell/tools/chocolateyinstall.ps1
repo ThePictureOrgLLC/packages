@@ -1,10 +1,10 @@
 $ErrorActionPreference = 'Stop'
-# Datewell 1.6.34: the signed Setup from The Picture Org, run silently (/S).
+# Datewell 1.6.39: the signed Setup from The Picture Org, run silently (/S).
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
   fileType       = 'exe'
-  url64bit       = 'https://pictureorg-keys.thepictureorg.workers.dev/release/datewell/ThePictureOrg-Datewell-Setup-1.6.34.exe'
-  checksum64     = '535830e8be930fe291d288e78594dce3731ddfc1ec6b05b79f8f74422347cf6c'
+  url64bit       = 'https://pictureorg-keys.thepictureorg.workers.dev/release/datewell/ThePictureOrg-Datewell-Setup-1.6.39.exe'
+  checksum64     = 'b79a9cb8b9ca709100f6ed09d618f1253c29340e176376b1216cbf464a716885'
   checksumType64 = 'sha256'
   silentArgs     = '/S'
   validExitCodes = @(0)

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>sortwell</id>
+    <version>1.6.25</version>
+    <title>Sortwell Batch Sorter</title>
+    <authors>The Picture Org LLC</authors>
+    <owners>The Picture Org LLC</owners>
+    <projectUrl>https://thepictureorg.com/sortwell</projectUrl>
+    <packageSourceUrl>https://github.com/ThePictureOrgLLC/packages</packageSourceUrl>
+    <docsUrl>https://thepictureorg.com/sortwell-guide</docsUrl>
+    <licenseUrl>https://github.com/ThePictureOrgLLC/packages/blob/main/licenses/sortwell.txt</licenseUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/ThePictureOrgLLC/packages@main/icons/sortwell.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <copyright>(c) 2026 The Picture Org LLC</copyright>
+    <tags>photo scanning sorting lightroom thepictureorg trial</tags>
+    <summary>Finds the divider cards in a folder of scans, reads the date, number and subject on each, and moves every batch into its own folder.</summary>
+    <description>Finds the divider cards in a folder of scans, reads the date, number and subject on each, and moves every batch into its own folder.
+
+Sortwell runs as a free 21-day trial, then needs a license key from https://thepictureorg.com/tools#buy.</description>
+    <releaseNotes>https://thepictureorg.com/sortwell</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

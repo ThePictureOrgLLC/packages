@@ -1,0 +1,44 @@
+{
+    "version": "1.16.8",
+    "description": "Checks, merges, trims, splits, titles and re-dates captured VHS, Hi8 and MiniDV video while keeping picture and sound in sync.",
+    "homepage": "https://thepictureorg.com/spoolwell",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://github.com/ThePictureOrgLLC/packages/blob/main/licenses/spoolwell.txt"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/toolbox/ThePictureOrg-Spoolwell-Setup-1.16.8.exe#/setup.exe",
+            "hash": "dc8996c142e7e6d46a66723c49f085c0452c839f36b6fb6f11ecce96a3085123"
+        }
+    },
+    "installer": {
+        "script": [
+            "$p = Start-Process \"$dir\\setup.exe\" -ArgumentList \"/S\" -Wait -PassThru",
+            "if ($p.ExitCode -ne 0) { throw \"Setup failed with exit code $($p.ExitCode)\" }",
+            "Remove-Item \"$dir\\setup.exe\""
+        ]
+    },
+    "uninstaller": {
+        "script": [
+            "$k = Get-ItemProperty \"HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\PictureOrgMediaToolbox\" -ErrorAction SilentlyContinue",
+            "if ($k -and $k.QuietUninstallString) { Start-Process cmd.exe -ArgumentList \"/c\", $k.QuietUninstallString -Wait }"
+        ]
+    },
+    "checkver": {
+        "url": "https://pictureorg-keys.thepictureorg.workers.dev/latest.json",
+        "jsonpath": "$.toolbox.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/toolbox/ThePictureOrg-Spoolwell-Setup-$version.exe#/setup.exe",
+                "hash": {
+                    "url": "https://pictureorg-keys.thepictureorg.workers.dev/latest.json",
+                    "jsonpath": "$.toolbox.installer.windows.sha256"
+                }
+            }
+        }
+    },
+    "notes": "Spoolwell runs as a free 21-day trial. Buy a license key at https://thepictureorg.com/tools#buy"
+}

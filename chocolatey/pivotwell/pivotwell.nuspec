@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>pivotwell</id>
+    <version>1.0.22</version>
+    <title>Pivotwell Photo Rotation Check</title>
+    <authors>The Picture Org LLC</authors>
+    <owners>The Picture Org LLC</owners>
+    <projectUrl>https://thepictureorg.com/pivotwell</projectUrl>
+    <packageSourceUrl>https://github.com/ThePictureOrgLLC/packages</packageSourceUrl>
+    <docsUrl>https://thepictureorg.com/pivotwell-guide</docsUrl>
+    <licenseUrl>https://github.com/ThePictureOrgLLC/packages/blob/main/licenses/pivotwell.txt</licenseUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/ThePictureOrgLLC/packages@main/icons/pivotwell.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <copyright>(c) 2026 The Picture Org LLC</copyright>
+    <tags>photo rotation lightroom thepictureorg trial</tags>
+    <summary>Finds sideways and upside-down photos and turns copies, never your originals.</summary>
+    <description>Finds sideways and upside-down photos and turns copies, never your originals. Lightroom Classic plug-in and Windows and Mac app.
+
+Pivotwell runs as a free 21-day trial, then needs a license key from https://thepictureorg.com/tools#buy.</description>
+    <releaseNotes>https://thepictureorg.com/pivotwell</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>

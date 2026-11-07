@@ -1,0 +1,44 @@
+{
+    "version": "1.6.74",
+    "description": "Finds every photo on a scan, straightens it and sets a clean crop. Lightroom Classic plug-in and Windows and Mac app for prints, slides, negatives and album pages.",
+    "homepage": "https://thepictureorg.com/squarewell",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://github.com/ThePictureOrgLLC/packages/blob/main/licenses/squarewell.txt"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/autocrop/ThePictureOrg-Squarewell-Setup-1.6.74.exe#/setup.exe",
+            "hash": "2e90b28cf8246c198a3958747c379083a7fe4f65867ace11c684327c05cc63b2"
+        }
+    },
+    "installer": {
+        "script": [
+            "$p = Start-Process \"$dir\\setup.exe\" -ArgumentList \"/S\" -Wait -PassThru",
+            "if ($p.ExitCode -ne 0) { throw \"Setup failed with exit code $($p.ExitCode)\" }",
+            "Remove-Item \"$dir\\setup.exe\""
+        ]
+    },
+    "uninstaller": {
+        "script": [
+            "$k = Get-ItemProperty \"HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\PictureOrgAutoCrop\" -ErrorAction SilentlyContinue",
+            "if ($k -and $k.QuietUninstallString) { Start-Process cmd.exe -ArgumentList \"/c\", $k.QuietUninstallString -Wait }"
+        ]
+    },
+    "checkver": {
+        "url": "https://pictureorg-keys.thepictureorg.workers.dev/latest.json",
+        "jsonpath": "$.autocrop.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/autocrop/ThePictureOrg-Squarewell-Setup-$version.exe#/setup.exe",
+                "hash": {
+                    "url": "https://pictureorg-keys.thepictureorg.workers.dev/latest.json",
+                    "jsonpath": "$.autocrop.installer.windows.sha256"
+                }
+            }
+        }
+    },
+    "notes": "Squarewell runs as a free 21-day trial. Buy a license key at https://thepictureorg.com/tools#buy"
+}

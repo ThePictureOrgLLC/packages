@@ -1,0 +1,44 @@
+{
+    "version": "1.6.25",
+    "description": "Finds the divider cards in a folder of scans, reads the date, number and subject on each, and moves every batch into its own folder.",
+    "homepage": "https://thepictureorg.com/sortwell",
+    "license": {
+        "identifier": "Proprietary",
+        "url": "https://github.com/ThePictureOrgLLC/packages/blob/main/licenses/sortwell.txt"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/sortwell/ThePictureOrg-Sortwell-Setup-1.6.25.exe#/setup.exe",
+            "hash": "4f4a639bd3f2db98b12a64e6488b589816cd533709b7d30643ac9ae0aa41732e"
+        }
+    },
+    "installer": {
+        "script": [
+            "$p = Start-Process \"$dir\\setup.exe\" -ArgumentList \"/S\" -Wait -PassThru",
+            "if ($p.ExitCode -ne 0) { throw \"Setup failed with exit code $($p.ExitCode)\" }",
+            "Remove-Item \"$dir\\setup.exe\""
+        ]
+    },
+    "uninstaller": {
+        "script": [
+            "$k = Get-ItemProperty \"HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\PictureOrgSortwell\" -ErrorAction SilentlyContinue",
+            "if ($k -and $k.QuietUninstallString) { Start-Process cmd.exe -ArgumentList \"/c\", $k.QuietUninstallString -Wait }"
+        ]
+    },
+    "checkver": {
+        "url": "https://pictureorg-keys.thepictureorg.workers.dev/latest.json",
+        "jsonpath": "$.sortwell.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/sortwell/ThePictureOrg-Sortwell-Setup-$version.exe#/setup.exe",
+                "hash": {
+                    "url": "https://pictureorg-keys.thepictureorg.workers.dev/latest.json",
+                    "jsonpath": "$.sortwell.installer.windows.sha256"
+                }
+            }
+        }
+    },
+    "notes": "Sortwell runs as a free 21-day trial. Buy a license key at https://thepictureorg.com/tools#buy"
+}

@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
   <metadata>
     <id>datewell</id>
-    <version>1.6.34</version>
+    <version>1.6.39</version>
     <title>Datewell</title>
     <authors>The Picture Org LLC</authors>
     <owners>The Picture Org LLC</owners>

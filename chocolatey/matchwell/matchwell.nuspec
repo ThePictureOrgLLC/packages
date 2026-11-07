@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>matchwell</id>
+    <version>1.6.28</version>
+    <title>Matchwell Photo Deduplicator</title>
+    <authors>The Picture Org LLC</authors>
+    <owners>The Picture Org LLC</owners>
+    <projectUrl>https://thepictureorg.com/matchwell</projectUrl>
+    <packageSourceUrl>https://github.com/ThePictureOrgLLC/packages</packageSourceUrl>
+    <docsUrl>https://thepictureorg.com/matchwell-guide</docsUrl>
+    <licenseUrl>https://github.com/ThePictureOrgLLC/packages/blob/main/licenses/matchwell.txt</licenseUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/ThePictureOrgLLC/packages@main/icons/matchwell.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <copyright>(c) 2026 The Picture Org LLC</copyright>
+    <tags>photo duplicates lightroom thepictureorg trial</tags>
+    <summary>Finds duplicate photos, keeps the best copy and merges keywords, people, captions and ratings from the others.</summary>
+    <description>Finds duplicate photos, keeps the best copy and merges keywords, people, captions and ratings from the others. Nothing is deleted.
+
+Matchwell runs as a free 21-day trial, then needs a license key from https://thepictureorg.com/tools#buy.</description>
+    <releaseNotes>https://thepictureorg.com/matchwell</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
