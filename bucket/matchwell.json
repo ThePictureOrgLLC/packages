@@ -1,5 +1,5 @@
 {
-    "version": "1.6.28",
+    "version": "1.7.3",
     "description": "Finds duplicate photos, keeps the best copy and merges keywords, people, captions and ratings from the others. Nothing is deleted.",
     "homepage": "https://thepictureorg.com/matchwell",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/matchwell/ThePictureOrg-Matchwell-Setup-1.6.28.exe#/setup.exe",
-            "hash": "936a23938ccdf3bac93aa41a8606005c0b5d51ddc9f1f8490275f0c2b00f72b8"
+            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/matchwell/ThePictureOrg-Matchwell-Setup-1.7.3.exe#/setup.exe",
+            "hash": "4117296a86a6d4465b7750796643185bcbcee91654729c4cf38bee467242c698"
         }
     },
     "installer": {

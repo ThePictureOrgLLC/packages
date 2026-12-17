@@ -1,5 +1,5 @@
 {
-    "version": "1.6.25",
+    "version": "1.6.33",
     "description": "Finds the divider cards in a folder of scans, reads the date, number and subject on each, and moves every batch into its own folder.",
     "homepage": "https://thepictureorg.com/sortwell",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/sortwell/ThePictureOrg-Sortwell-Setup-1.6.25.exe#/setup.exe",
-            "hash": "4f4a639bd3f2db98b12a64e6488b589816cd533709b7d30643ac9ae0aa41732e"
+            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/sortwell/ThePictureOrg-Sortwell-Setup-1.6.33.exe#/setup.exe",
+            "hash": "96b2da1c3ec07708f5e2d32d30ad46fbdb0aeda53e6c9d376466f2ef97bf0988"
         }
     },
     "installer": {

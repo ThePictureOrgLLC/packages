@@ -1,5 +1,5 @@
 {
-    "version": "1.0.22",
+    "version": "1.0.32",
     "description": "Finds sideways and upside-down photos and turns copies, never your originals. Lightroom Classic plug-in and Windows and Mac app.",
     "homepage": "https://thepictureorg.com/pivotwell",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/rotationcheck/ThePictureOrg-Pivotwell-Setup-1.0.22.exe#/setup.exe",
-            "hash": "d27afb8a6a4e864851a248cb66d06cd8987b950881ee72a207da2d7ba547a2ab"
+            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/rotationcheck/ThePictureOrg-Pivotwell-Setup-1.0.32.exe#/setup.exe",
+            "hash": "75fc90c2e374b002da0d1cba843248e92cbbda3cb51f8851190de224953ebc57"
         }
     },
     "installer": {

@@ -1,5 +1,5 @@
 {
-    "version": "1.6.74",
+    "version": "1.6.110",
     "description": "Finds every photo on a scan, straightens it and sets a clean crop. Lightroom Classic plug-in and Windows and Mac app for prints, slides, negatives and album pages.",
     "homepage": "https://thepictureorg.com/squarewell",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/autocrop/ThePictureOrg-Squarewell-Setup-1.6.74.exe#/setup.exe",
-            "hash": "2e90b28cf8246c198a3958747c379083a7fe4f65867ace11c684327c05cc63b2"
+            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/autocrop/ThePictureOrg-Squarewell-Setup-1.6.110.exe#/setup.exe",
+            "hash": "d2bf664d81607d6780a8370fdadb55e6ece43705d1e00c8aa36a449367ebf25d"
         }
     },
     "installer": {

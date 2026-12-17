@@ -1,5 +1,5 @@
 {
-    "version": "1.6.39",
+    "version": "1.18.3",
     "description": "Sets each photo's Date Taken from the date in its file name, a camera date stamp or a date printed on the border. Preview first, undo any run.",
     "homepage": "https://thepictureorg.com/datewell",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/datewell/ThePictureOrg-Datewell-Setup-1.6.39.exe#/setup.exe",
-            "hash": "b79a9cb8b9ca709100f6ed09d618f1253c29340e176376b1216cbf464a716885"
+            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/datewell/ThePictureOrg-Datewell-Setup-1.18.3.exe#/setup.exe",
+            "hash": "ff6176a1fb26cf671c3697b0631733301223dc896c878c49690a209c3f0dbec2"
         }
     },
     "installer": {
