@@ -1,5 +1,5 @@
 {
-    "version": "1.2.3",
+    "version": "1.2.5",
     "description": "Finds and removes empty folders on photo drives, with a preview and a log. Windows and Mac app plus a Lightroom Classic plug-in.",
     "homepage": "https://thepictureorg.com/sweepwell",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/sweepwright/ThePictureOrg-Sweepwell-Setup-1.2.3.exe#/setup.exe",
-            "hash": "b32d8a3300cb0659d7c59c01f02f0dd835090d783b4e2212e1e4d76e97a9f963"
+            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/sweepwright/ThePictureOrg-Sweepwell-Setup-1.2.5.exe#/setup.exe",
+            "hash": "c4345f65faefeb05627bfbb34f0427d31efdc55ffbaa6928ba7e796c40ff4957"
         }
     },
     "installer": {
