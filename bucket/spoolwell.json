@@ -1,5 +1,5 @@
 {
-    "version": "1.20.2",
+    "version": "1.26.0",
     "description": "Checks, merges, trims, splits, titles and re-dates captured VHS, Hi8 and MiniDV video while keeping picture and sound in sync.",
     "homepage": "https://thepictureorg.com/spoolwell",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/toolbox/ThePictureOrg-Spoolwell-Setup-1.20.2.exe#/setup.exe",
-            "hash": "aaa3659c17f0e5a4f10bdbdcde78e7b1b8019e9c7d126d023e7185b462abe4ff"
+            "url": "https://pictureorg-keys.thepictureorg.workers.dev/release/toolbox/ThePictureOrg-Spoolwell-Setup-1.26.0.exe#/setup.exe",
+            "hash": "83d8d64fb1103447bb9c615f6115db25dc361700eeb8ce1584e87e4acdbd9654"
         }
     },
     "installer": {
